@@ -1,0 +1,50 @@
+{
+  "name": "fms",
+  "version": "1.2.3",
+  "description": "The Official Freetime Maker Shop Desktop App from Freetime Maker.",
+  "main": "main.js",
+  "productName": "Freetime Maker Shop",
+  "author": {
+    "name": "Freetime Maker",
+    "email": "jamieachatz@gmail.com",
+    "url": "https://freetimemaker.github.io/Freetime-Maker-Shop/"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.freetime.fms",
+    "linux": {
+      "target": [
+        "deb",
+        "rpm"
+      ],
+      "icon": "icon"
+    }
+  },
+  "publish": [
+    {
+      "provider": "github",
+      "owner": "FreetimeMaker",
+      "repo": "freetimemaker-fms"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FreetimeMaker/freetimemaker-fms.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FreetimeMaker/freetimemaker-fms/issues"
+  },
+  "homepage": "https://github.com/FreetimeMaker/freetimemaker-fms#readme",
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.4.0"
+  },
+  "dependencies": {
+    "electron-updater": "^6.7.3",
+    "update-electron-app": "^3.1.2"
+  }
+}
